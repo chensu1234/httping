@@ -1,0 +1,33 @@
+{
+  "name": "httping",
+  "version": "1.0.0",
+  "description": "HTTP endpoint health checker with latency metrics, SSL monitoring, and alerting",
+  "main": "src/lib/httping.js",
+  "bin": {
+    "httping": "./bin/httping.js"
+  },
+  "scripts": {
+    "start": "node ./bin/httping.js",
+    "test": "node --test test/*.test.js",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "http",
+    "health-check",
+    "latency",
+    "monitoring",
+    "ssl",
+    "devops",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "yaml": "^2.4.0"
+  }
+}

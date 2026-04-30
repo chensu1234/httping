@@ -1,0 +1,6 @@
+endpoints:
+  - url: https://a.com/health
+    name: Service A
+    method: GET
+  - url: https://b.com
+    method: HEAD

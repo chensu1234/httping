@@ -1,0 +1,29 @@
+# ─── Sample endpoints file ───────────────────────────────────────────────────
+# Use with:  httping --file ./config/endpoints.yaml
+# Supports both list form and map form (shown below, pick one).
+
+endpoints:
+  # ── List form ────────────────────────────────────────────────────────────────
+  - url: https://httpbin.org/status/200
+    name: httpbin 200
+    method: GET
+
+  - url: https://httpbin.org/delay/1
+    name: httpbin slow
+    method: GET
+
+  - url: https://expired.badssl.com/
+    name: BadSSL Expired
+    method: GET
+
+  - url: https://badssl.com/
+    name: BadSSL Homepage
+    method: HEAD
+
+  # ── Map form ─────────────────────────────────────────────────────────────────
+  # github-api:
+  #   url: https://api.github.com/zen
+  #   method: GET
+  # cloudflare:
+  #   url: https://www.cloudflare.com/cdn-cgi/trace
+  #   method: GET

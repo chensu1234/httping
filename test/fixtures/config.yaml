@@ -1,0 +1,5 @@
+mode: terminal
+interval: 500
+timeout: 3000
+quiet: true
+verbose: false

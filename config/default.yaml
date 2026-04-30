@@ -1,0 +1,42 @@
+# ─── httping default configuration ──────────────────────────────────────────
+# This file is loaded automatically when no --config flag is provided.
+# Paths searched (first found wins):
+#   ./httping.yaml  or  ./httping.yml  or  ./httping.json
+#   ~/.config/httping/httping.yaml
+
+# ─── Target ──────────────────────────────────────────────────────────────────
+# Single URL to ping (or use the --url flag)
+# url: https://api.example.com/health
+
+# ─── Batch endpoints file ────────────────────────────────────────────────────
+# Path to a YAML/JSON file listing multiple endpoints (or use --file)
+# file: ./endpoints.yaml
+
+# ─── Output ───────────────────────────────────────────────────────────────────
+mode: terminal          # terminal | json | csv
+output:                 # Output file path (stdout if omitted)
+
+# ─── Behaviour ────────────────────────────────────────────────────────────────
+count: 0                # 0 = unlimited; number of ping rounds before exit
+interval: 1000          # Milliseconds between each round of pings
+timeout: 5000           # Milliseconds before a request times out
+insecure: false         # Skip SSL certificate verification (true = allow bad certs)
+
+# ─── Display ───────────────────────────────────────────────────────────────────
+colors: true            # Enable color output (auto-detected if omitted)
+quiet: false            # Suppress startup banner and summary
+verbose: false          # Show debug output
+
+# ─── Custom headers ───────────────────────────────────────────────────────────
+# headers:
+#   Authorization: "Bearer token"
+#   X-Custom-Header: "value"
+
+# ─── Alert thresholds ─────────────────────────────────────────────────────────
+# These can also be controlled via environment variables:
+#   HTTPPING_ALERT_COMMAND  — shell command to run on alert
+#   HTTPPING_WEBHOOK_URL    — webhook URL to POST alert JSON
+# alertThresholds:
+#   failureCount: 3          # consecutive failures before alerting
+#   latencyMs: 2000          # alert if response exceeds this latency
+#   sslExpiryDays: 14       # alert if cert expires within this many days

@@ -1,0 +1,7 @@
+endpoints:
+  svc-a:
+    url: https://a.com/health
+    method: GET
+  svc-b:
+    url: https://b.com/status
+    method: GET
